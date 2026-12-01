@@ -140,6 +140,7 @@
       kdePackages.kleopatra
 
       # Sonstiges
+      abcde
       digikam
       gh
       gocr
