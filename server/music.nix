@@ -45,11 +45,7 @@ in
     avahi = {
       enable = true;
       openFirewall = true;
-      reflector = true;
-      publish = {
-        enable = true;
-        userServices = true;
-      };
+      settings.reflector.enable-reflector = true;
     };
     music-assistant = {
       enable = true;
