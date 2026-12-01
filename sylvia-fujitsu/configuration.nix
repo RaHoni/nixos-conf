@@ -153,7 +153,6 @@
       skanlite
       tvbrowser
       whatsie
-      zoom
       yubioath-flutter
     ];
 
