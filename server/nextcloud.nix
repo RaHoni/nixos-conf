@@ -14,10 +14,6 @@ in
     nextcloud_service = {
       sopsFile = ../secrets/server/kanidm.yaml;
     };
-    adminpass = {
-      sopsFile = ../secrets/nextcloud/secrets.yaml;
-      owner = config.users.users.nextcloud.name;
-    };
   };
   systemd.tmpfiles.rules = [
     "d /var/data 770 nextcloud nextcloud"
@@ -33,7 +29,6 @@ in
 
     config = {
       dbtype = "mysql";
-      adminpassFile = config.sops.secrets.adminpass.path;
     };
 
     maxUploadSize = "10G";
