@@ -31,7 +31,7 @@
       nixos-generators
       kdePackages.kleopatra
       gh
-      tetex
+      texliveFull
       nixpkgs-fmt
       pre-commit
       maliit-keyboard
