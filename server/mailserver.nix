@@ -26,7 +26,8 @@ in
     nameservers = [ "1.1.1.1" ];
   };
 
-  services.resolved.enable = true;
+  services.resolved.enable = false;
+  services.knot-resolver.enable = true;
 
   #networking.wireguard.enable = true;
   networking.wg-quick.interfaces.wg0 = {
@@ -53,8 +54,10 @@ in
     stateVersion = 5;
     fqdn = "mail.honermann.info";
     domains = [ "honermann.info" ];
-    enableSubmission = true; # Enable SMTP with starttls this is discouraged but needed for jellyseer
-    enableManageSieve = true;
+    listeners = {
+      submission.enable = true; # Enable SMTP with starttls this is discouraged but needed for jellyseer
+      manageSieve.enable = true;
+    };
 
     aliases = {
       "abuse@honermann.info" = [ "raoul@honermann.info" ];
