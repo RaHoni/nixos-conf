@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 {
   nix.settings.allowed-uris = [
     "github:"
@@ -45,6 +45,7 @@
     enable = true;
     openFirewall = true;
     secretKeyFile = config.sops.secrets.binarySigKey.path;
+    package = pkgs.nix-serve-ng;
   };
 
   myModules.folder.folders = {
