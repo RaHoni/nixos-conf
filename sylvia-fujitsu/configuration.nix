@@ -144,6 +144,7 @@
       digikam
       gh
       gocr
+      jameica
       mc
       mediathekview
       nextcloud-client
