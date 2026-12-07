@@ -53,7 +53,7 @@
     };
 
     nixvim-stable = {
-      url = "github:nix-community/nixvim/"; # nixos-26.11";
+      url = "github:nix-community/nixvim/nixos-26.11";
     };
 
     plasma-manager = {
@@ -90,7 +90,7 @@
     };
 
     stylix = {
-      url = "github:danth/stylix"; # /release-26.11";
+      url = "github:danth/stylix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
   };
