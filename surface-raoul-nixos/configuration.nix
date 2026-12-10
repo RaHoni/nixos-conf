@@ -88,8 +88,11 @@
   };
 
   services.xserver.wacom.enable = true;
-  myModules.autoUpgrade.enable = true;
-  myModules.autoUpgrade.delayForInternet = true;
+  myModules.autoUpgrade = {
+    enable = true;
+    delayForInternet = true;
+    allowReboot = true;
+  };
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ 22 ];
   # networking.firewall.allowedUDPPorts = [ ... ];
