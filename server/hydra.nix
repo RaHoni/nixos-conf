@@ -13,6 +13,7 @@
     useSubstitutes = true;
     hydraURL = "https://hydra.honermann.info";
     notificationSender = "hydra@honermann.info";
+    evaluatorSettings.evaluator_max_memory_size = 6144;
   };
 
   networking.firewall.allowedTCPPorts = [ config.services.hydra.port ];
