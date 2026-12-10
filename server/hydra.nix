@@ -37,8 +37,9 @@
 
   boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 
-  sops.secrets.binarySigKey = {
-    sopsFile = ../secrets/r-desktop/hydra.yaml;
+  sops.secrets = {
+    binarySigKey.sopsFile = ../secrets/r-desktop/hydra.yaml;
+    git-credentials.group = "keys";
   };
 
   services.nix-serve = {
