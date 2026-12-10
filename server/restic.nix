@@ -9,7 +9,7 @@
     privateRepos = true;
     dataDir = "/restic";
     htpasswd-file = config.sops.secrets.htpasswd.path;
-    listenAddress = "8080";
+    listenAddress = "8100";
   };
-  networking.firewall.allowedTCPPorts = [ 8080 ];
+  networking.firewall.allowedTCPPorts = [ 8100 ];
 }

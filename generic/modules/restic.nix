@@ -24,7 +24,7 @@ let
 
   restic-options = {
     config = {
-      repository = mkDefault "rest:http://server:8080/${cfg.user}/${cfg.repositoryName}";
+      repository = mkDefault "rest:http://server:8100/${cfg.user}/${cfg.repositoryName}";
       passwordFile = mkDefault config.sops.secrets.repo-passwd.path;
       environmentFile = mkDefault config.sops.templates.restic-http-conf.path;
       progressFps = mkDefault 0.1;
