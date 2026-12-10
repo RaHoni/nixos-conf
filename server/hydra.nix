@@ -39,7 +39,10 @@
 
   sops.secrets = {
     binarySigKey.sopsFile = ../secrets/r-desktop/hydra.yaml;
-    git-credentials.group = "keys";
+    git-credentials = {
+      group = config.users.groups.keys.name;
+      mode = "0440";
+    };
   };
 
   services.nix-serve = {
@@ -54,4 +57,9 @@
     "/var/lib/hydra".backup = false;
   };
   users.users.hydra.extraGroups = [ "keys" ];
+  programs.git = {
+    enable = true;
+    config.credential."https://github.com/RaHoni/".helper =
+      "store --file=${config.sops.secrets.git-credentials.path}";
+  };
 }
