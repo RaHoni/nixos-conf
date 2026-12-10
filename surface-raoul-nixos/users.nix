@@ -34,4 +34,6 @@
       openssh.authorizedKeys.keyFiles = [ (self + /generic/sshPubkeys/Surface_id_ed25519.pub) ];
     };
   };
+
+  services.displayManager.autoLogin.user = "gast";
 }
