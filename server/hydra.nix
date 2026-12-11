@@ -1,4 +1,7 @@
 { config, pkgs, ... }:
+let
+  grpc = config.services.hydra.queueRunner.grpc;
+in
 {
   nix.settings.allowed-uris = [
     "github:"
@@ -14,6 +17,11 @@
     hydraURL = "https://hydra.honermann.info";
     notificationSender = "hydra@honermann.info";
     evaluatorSettings.evaluator_max_memory_size = 6144;
+  };
+
+  services.hydra-builder = {
+    enable = true;
+    queueRunnerAddr = "http://${grpc.address}:${toString grpc.port}";
   };
 
   networking.firewall.allowedTCPPorts = [ config.services.hydra.port ];
