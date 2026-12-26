@@ -291,6 +291,17 @@ in
             "messdiener"
           ];
         };
+        jasmine = {
+          displayName = "Jasmine";
+          legalName = "Jasmine Weyck";
+          mailAddresses = [ "jasmine.weyck@web.de" ];
+          groups = [
+            "nextcloud"
+            "audiobookshelf"
+            "headscale"
+            "jellyfin"
+          ];
+        };
         maximilian = {
           displayName = "maximilian";
           legalName = "Maximilian Inckmann";
