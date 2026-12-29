@@ -49,7 +49,7 @@ in
     };
     music-assistant = {
       enable = true;
-      package = pkgs.unstable.music-assistant;
+      #package = pkgs.unstable.music-assistant; # ToDo: Switch to unstable for better Updates but providers does not work with current unstable
       providers = [
         "audiobookshelf"
         "hass"
